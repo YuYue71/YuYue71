@@ -22,28 +22,28 @@
 
 ## 關於我 | About Me
 
-我是 **幽月 YuYue**, 直接叫我幽月就好了. 是個抽象的碳基生物, 內向的個性跟雙子座的天性時常互相矛盾.
+- 我是 **幽月 YuYue**, 直接叫我幽月就好了. 是個抽象的碳基生物, 內向的個性跟雙子座的天性時常互相矛盾.
 
-我的性格屬於純種的"自適應萬象性格", 幾乎跟什麼人都合得來. 有我在的地方, 氣氛很少會低迷太久. 簡單來說, 我就是個很怪很抽象, 但非常好相處的傢伙. 跟我當朋友不會有壞處的!
+- 我的性格屬於純種的"自適應萬象性格", 幾乎跟什麼人都合得來. 有我在的地方, 氣氛很少會低迷太久. 簡單來說, 我就是個很怪很抽象, 但非常好相處的傢伙. 跟我當朋友不會有壞處的!
 
-我喜歡玩各式各樣的遊戲, 光是 Minecraft 就玩了 **10 萬個小時以上**, 紅石, 建築, 指令我都有涉獵. 玩遊戲時, 我喜歡推演各種遊戲機制是怎麼運作的. 弄懂了以後, 我也會自己設計玩法, 甚至動手開發模組. 如果我的作品能得到別人的認可, 我會非常開心.
+- 我喜歡玩各式各樣的遊戲, 光是 Minecraft 就玩了 **10 萬個小時以上**, 紅石, 建築, 指令我都有涉獵. 玩遊戲時, 我喜歡推演各種遊戲機制是怎麼運作的. 弄懂了以後, 我也會自己設計玩法, 甚至動手開發模組. 如果我的作品能得到別人的認可, 我會非常開心.
 
-> 我的夢想是有一天能做出一款真正 **好玩又耐玩** 的遊戲. 我不希望自己有一天也被利益蒙蔽了雙眼, 忘了做遊戲的初衷.
+> - 我的夢想是有一天能做出一款真正 **好玩又耐玩** 的遊戲. 我不希望自己有一天也被利益蒙蔽了雙眼, 忘了做遊戲的初衷.
 
-為了這個夢想, 我一直在學習各種相關知識, 其中又以玩家心理學鑽研得最深. 我自己玩遊戲時, 也會特別留意哪些地方讓我玩得開心, 為什麼過了這麼久還會想回來玩. 我希望玩家玩我的遊戲時, 能打從心底感到開心, 而不是只靠各種刺激多巴胺分泌的手段, 換來一時的快感.
+- 為了這個夢想, 我一直在學習各種相關知識, 其中又以玩家心理學鑽研得最深. 我自己玩遊戲時, 也會特別留意哪些地方讓我玩得開心, 為什麼過了這麼久還會想回來玩. 我希望玩家玩我的遊戲時, 能打從心底感到開心, 而不是只靠各種刺激多巴胺分泌的手段, 換來一時的快感.
 
 <details>
 <summary><strong>Read in English</strong></summary>
 
-I'm **YuYue**, a rather odd carbon-based life form whose introverted side and inner Gemini are constantly at odds.
+- I'm **YuYue**, a rather odd carbon-based life form whose introverted side and inner Gemini are constantly at odds.
 
-I like to think of myself as a purebred social chameleon. I get along with just about anyone, and the mood rarely stays gloomy for long when I'm around. Long story short, I'm a bit of a weirdo, but I'm really easy to get along with. You can't go wrong being friends with me!
+- I like to think of myself as a purebred social chameleon. I get along with just about anyone, and the mood rarely stays gloomy for long when I'm around. Long story short, I'm a bit of a weirdo, but I'm really easy to get along with. You can't go wrong being friends with me!
 
-I play all sorts of games. I've spent **over 100,000 hours** in Minecraft alone, dabbling in redstone, building and commands. I like figuring out how game mechanics work, then coming up with mechanics of my own and even making mods. It makes me really happy when people appreciate something I've made.
+- I play all sorts of games. I've spent **over 100,000 hours** in Minecraft alone, dabbling in redstone, building and commands. I like figuring out how game mechanics work, then coming up with mechanics of my own and even making mods. It makes me really happy when people appreciate something I've made.
 
-> My dream is to make a game that's genuinely **fun** and **stays fun**. I never want to get so caught up in making money that I forget why I wanted to make games in the first place.
+> - My dream is to make a game that's genuinely **fun** and **stays fun**. I never want to get so caught up in making money that I forget why I wanted to make games in the first place.
 
-I've been learning everything I can about making games, especially player psychology. When I play, I pay close attention to what I'm enjoying and what keeps me coming back long after I first picked up a game. I want people to feel genuinely happy playing my game, rather than just getting a quick dopamine hit.
+- I've been learning everything I can about making games, especially player psychology. When I play, I pay close attention to what I'm enjoying and what keeps me coming back long after I first picked up a game. I want people to feel genuinely happy playing my game, rather than just getting a quick dopamine hit.
 
 </details>
 
