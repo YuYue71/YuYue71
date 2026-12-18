@@ -1,152 +1,96 @@
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
-  <br/><br/>
-</div>
 
-<!-- 主標題 - 黑暗沉默風格 -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=32&duration=3000&pause=1000&color=E0E0E0&center=true&width=600&lines=YuYue+Sama;Game+Developer+%7C+Creative+Soul;%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC%E8%80%85+%7C+%E5%89%B5%E6%84%8F%E8%88%87%E9%9D%88%E9%AD%82" alt="Typing animation" />
-</div>
-
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
-  <br/><br/>
-</div>
-
-<!-- 訪客計數器 -->
-<div align="center">
-
-### 造訪次數 Number of visits
-
-  <img src="https://count.getloli.com/@YuYue71?theme=moebooru" alt="Profile Views" />
-
-  <br/>
-
-  ---
-</div>
-
-<div align="center">
-
-### 這是我女兒Luna!!
-[![Luna!](https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/gif/Luna_Run_Left.gif)](https:#)
-[![Luna!](https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/Luna_Left.png)](https:#)
-[![Luna!](https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/gif/standby.gif)](https:#)
-[![Luna!](https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/Luna_Right.png)](https:#)
-[![Luna!](https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/gif/Luna_Run_Right.gif)](https:#)
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
+<br><br>
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=32&duration=3000&pause=1000&color=7896CD&center=true&vCenter=true&height=40&width=600&lines=YuYue+Sama;Game+Developer+%7C+Creative+Soul;%E9%81%8A%E6%88%B2%E9%96%8B%E7%99%BC%E8%80%85+%7C+%E5%89%B5%E6%84%8F%E8%88%87%E9%9D%88%E9%AD%82" alt="YuYue Sama | Game Developer | Creative Soul" />
+<br>
+<img src="./subtitle.svg" width="300" height="22" alt="Taiwan / Indie Developer / Gamer">
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
 
-### 關於我 About Me
+**這是我女兒 Luna!!**
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
+<p align="center">
+  <img width="15%" src="https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/gif/Luna_Run_Left.gif?raw=true" alt="Luna 向左跑">
+  <img width="15%" src="https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/Luna_Left.png?raw=true" alt="Luna 面向左側">
+  <img width="15%" src="https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/gif/standby.gif?raw=true" alt="Luna 待機">
+  <img width="15%" src="https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/Luna_Right.png?raw=true" alt="Luna 面向右側">
+  <img width="15%" src="https://github.com/YuYue71/GamesDevelop/blob/main/%E5%81%BD%E6%9C%88/%E5%8B%95%E7%95%AB/Player_Luna/gif/Luna_Run_Right.gif?raw=true" alt="Luna 向右跑">
+</p>
 
 </div>
 
+## 關於我 | About Me
 
-## 簡介 | Profile
-- **Passionate Game Developer** from Taiwan with deep love for creative game development
-- **資深遊戲愛好者** 來自台灣，對遊戲開發充滿熱情
-- **Self-taught Creative** learning to transform passion into reality
-- **自學創意人** 正在努力將熱情轉化為現實
-- **Collaborative Spirit** seeking like-minded partners for innovative projects
-- **開放協作** 尋找志同道合的開發夥伴
-- **Eternal Learner** constantly expanding technical and creative horizons
-- **永遠學習** 不斷拓展技術與創意視野
+我是 **幽月 YuYue**, 直接叫我幽月就好了. 是個抽象的碳基生物, 內向的個性跟雙子座的天性時常互相矛盾.
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
-</div>
+我的性格屬於純種的"自適應萬象性格", 幾乎跟什麼人都合得來. 有我在的地方, 氣氛很少會低迷太久. 簡單來說, 我就是個很怪很抽象, 但非常好相處的傢伙. 跟我當朋友不會有壞處的!
 
-## 旅程 | Journey
-> - I've been captivated by games since childhood. What started as pure enjoyment has evolved into a mission: **to create experiences that move people**. Currently, I'm combining technical skills with creative vision to build games that matter.
-> - 從小就被遊戲世界所吸引。我的熱情已經演變成一個使命：**創造能感動人心的遊戲體驗**。目前，我正在結合技術技能與創意願景，致力於開發有意義的遊戲作品。
+我喜歡玩各式各樣的遊戲, 光是 Minecraft 就玩了 **10 萬個小時以上**, 紅石, 建築, 指令我都有涉獵. 玩遊戲時, 我喜歡推演各種遊戲機制是怎麼運作的. 弄懂了以後, 我也會自己設計玩法, 甚至動手開發模組. 如果我的作品能得到別人的認可, 我會非常開心.
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
-</div>
+> 我的夢想是有一天能做出一款真正 **好玩又耐玩** 的遊戲. 我不希望自己有一天也被利益蒙蔽了雙眼, 忘了做遊戲的初衷.
+
+為了這個夢想, 我一直在學習各種相關知識, 其中又以玩家心理學鑽研得最深. 我自己玩遊戲時, 也會特別留意哪些地方讓我玩得開心, 為什麼過了這麼久還會想回來玩. 我希望玩家玩我的遊戲時, 能打從心底感到開心, 而不是只靠各種刺激多巴胺分泌的手段, 換來一時的快感.
+
+<details>
+<summary><strong>Read in English</strong></summary>
+
+I'm **YuYue**, a rather odd carbon-based life form whose introverted side and inner Gemini are constantly at odds.
+
+I like to think of myself as a purebred social chameleon. I get along with just about anyone, and the mood rarely stays gloomy for long when I'm around. Long story short, I'm a bit of a weirdo, but I'm really easy to get along with. You can't go wrong being friends with me!
+
+I play all sorts of games. I've spent **over 100,000 hours** in Minecraft alone, dabbling in redstone, building and commands. I like figuring out how game mechanics work, then coming up with mechanics of my own and even making mods. It makes me really happy when people appreciate something I've made.
+
+> My dream is to make a game that's genuinely **fun** and **stays fun**. I never want to get so caught up in making money that I forget why I wanted to make games in the first place.
+
+I've been learning everything I can about making games, especially player psychology. When I play, I pay close attention to what I'm enjoying and what keeps me coming back long after I first picked up a game. I want people to feel genuinely happy playing my game, rather than just getting a quick dopamine hit.
+
+</details>
+
+<br>
 
 ## 技術棧 | Tech Stack
+
 <div align="center">
 
-**語言 | Languages**
-<br/>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,css,html,md,py,java,js,bash,ts,go,mcfunction" />
-  </a>
-</p>
-
-<br/>
-
-**工具 | Tools**
-<br/>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=anaconda,androidstudio,blender,clion,idea,rider,pycharm,webstorm,phpstorm,cloudflare,discordjs,dotnet,dynamodb,eclipse,figma,gcp,git,gradle,mysql,nodejs,powershell,react,sequelize,unity,visualstudio,vscode" />
-  </a>
-</p>
-
-<br/>
-
-**社群 | Community**
-<br/>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=discord,github,gmail,instagram,twitter" />
-  </a>
-</p>
-
-<br/>
-
-**平台 | Platform**
-<br/>
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=windows,linux" />
-  </a>
-</p>
+<img width="228" src="./tech/game.svg?v=d277b82" alt="遊戲開發與設計 / Game Development &amp; Design - Unity, C#, .NET, Blender, Figma, Rider, Aseprite, LDtk, REAPER">
+<img width="228" src="./tech/mods.svg?v=d277b82" alt="遊戲模組與資料包 / Mods &amp; Data Packs - Minecraft, Fabric, BepInEx, Harmony, dnSpy">
+<img width="228" src="./tech/languages.svg?v=d277b82" alt="語言與腳本 / Languages &amp; Scripting - Python, Java, JavaScript, TypeScript, Go, HTML, CSS, Bash, PowerShell, Markdown"><br>
+<img width="228" src="./tech/web.svg?v=d277b82" alt="網頁開發與雲端服務 / Web &amp; Cloud - React, Node.js, Discord.js, Sequelize, MySQL, DynamoDB, Google Cloud, Cloudflare">
+<img width="228" src="./tech/data.svg?v=d277b82" alt="後端與資料處理 / Backend &amp; Data - JSON, LZ4, Discord, aiohttp">
+<img width="228" src="./tech/ai.svg?v=d277b82" alt="AI 協作與模型訓練 / AI Tools &amp; Fine-Tuning - Codex, Claude, Gemini, GitHub Copilot, Google AI Studio"><br>
+<img width="228" src="./tech/build.svg?v=d277b82" alt="版本控制與建置測試 / Version Control, Build &amp; Testing - GitHub, Git, GitHub Actions, Gradle, Maven, JUnit 5">
+<img width="228" src="./tech/tools.svg?v=d277b82" alt="開發工具 / Development Tools - Anaconda, Android Studio, CLion, IntelliJ IDEA, PyCharm, WebStorm, PhpStorm, Eclipse, Visual Studio, VS Code">
+<img width="228" src="./tech/systems.svg?v=d277b82" alt="作業系統 / Operating Systems - Windows, Linux">
 
 </div>
 
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
-</div>
+<br>
 
-## GitHub 工作流 | GitHub Stats
+## GitHub 動態 | GitHub Stats
 
 <div align="center">
 
 ![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YuYue71&theme=github_dark)
 
+**造訪次數 | Profile Views**
+
+<img src="https://count.getloli.com/@YuYue71?theme=moebooru" alt="Profile Views" />
+
 </div>
 
-> ##### ~~⬆⬆我要造一個高原⬆⬆~~
-> ###### ~~(不小心造成西馬拉雅了..)~~
+---
 
 <div align="center">
 
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="1000"/>
+**感謝你的造訪! | Thanks for visiting!**
 
-  <br/><br/>
-
-  <p>Thanks for visiting!</p>
-  <p>感謝你的造訪!</p>
-  
-  <sub>Game design isn't about designing games; it's about designing players</sub>
+<sub>Game design isn't about designing games; it's about designing players</sub>
 
   <!--STATS-START-->
   <sub>Last Updated: 2026-05-06 00:00:00 UTC</sub>
   <!--STATS-END-->
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+
 </div>
-
-
-
-<!-- 隱藏的註解：GitHub Actions 自動更新提示 -->
-<!-- 此 README 會通過 GitHub Actions 定期自動更新統計數據 -->
-<!-- This README is automatically updated by GitHub Actions -->
